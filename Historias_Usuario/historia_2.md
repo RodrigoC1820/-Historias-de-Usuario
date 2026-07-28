@@ -1,8 +1,6 @@
 # Historia de Usuario 2: Realizar pedido
 
-Como usuario,
-quiero seleccionar la opción de pedido,
-para iniciar el proceso de solicitud de productos o servicios.
+Como usuario, quiero seleccionar la opción de pedido, para iniciar el proceso de solicitud de productos o servicios.
 
 ## Criterios de aceptación
 

@@ -1,8 +1,6 @@
 # Historia de Usuario 3: Solicitar soporte
 
-Como usuario,
-quiero seleccionar la opción de soporte,
-para recibir ayuda o información sobre el servicio.
+Como usuario, quiero seleccionar la opción de soporte, para recibir ayuda o información sobre el servicio.
 
 ## Criterios de aceptación
 
